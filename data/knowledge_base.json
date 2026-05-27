@@ -1,0 +1,852 @@
+[
+  {
+    "id": 1,
+    "category": "home_loan",
+    "title": "Affordable Home Loan for Young Professional",
+    "scenario": "A 28-year-old software engineer earning 1.2L/month wants a 40 lakh home loan at 8.5% for 20 years.",
+    "context": "First-time buyer with no existing EMIs, stable job in IT sector, dual income household.",
+    "rules": [
+      "EMI to income ratio under 35% is generally safe for home loans",
+      "First-time home buyers should aim for 20% down payment",
+      "20-year tenure is standard for home loans but increases total interest significantly"
+    ],
+    "outcome": "Good. EMI of roughly 34,700/month is about 29% of income. Comfortable with dual income.",
+    "advice": "This is a reasonable home loan. Consider prepaying 1-2 EMIs extra per year to reduce tenure by 3-5 years. Build 6 months of emergency fund before taking the loan."
+  },
+  {
+    "id": 2,
+    "category": "home_loan",
+    "title": "High-Value Home Loan Risk",
+    "scenario": "A couple earning 1.5L combined wants a 1.2 crore home loan at 9% for 25 years.",
+    "context": "Premium property in metro city, both partners working, one car loan EMI of 12,000 already running.",
+    "rules": [
+      "Total EMIs should not exceed 40% of combined income",
+      "High-value loans above 75 lakhs need careful debt-to-income analysis",
+      "25-year tenure leads to paying nearly double the principal in interest"
+    ],
+    "outcome": "Risky. EMI around 1,00,700/month plus existing 12,000 = 1,12,700 total. That is 75% of income.",
+    "advice": "This loan is too large for your current income. Either increase down payment to reduce the loan to under 80 lakhs, or wait until income grows. Your total EMI burden should not cross 45% of combined income."
+  },
+  {
+    "id": 3,
+    "category": "home_loan",
+    "title": "Home Loan with Variable Rate Consideration",
+    "scenario": "Borrower considering floating rate home loan at 8.25% when fixed rate is 9.5%.",
+    "context": "RBI repo rate has been stable, borrower worried about future rate hikes.",
+    "rules": [
+      "Floating rate loans are 1-2% cheaper initially but carry rate hike risk",
+      "If rates rise by 2%, EMI can increase by 15-20%",
+      "Fixed rate provides payment certainty at higher initial cost"
+    ],
+    "outcome": "Moderate. Floating rate saves money initially but carries uncertainty.",
+    "advice": "If you prefer predictability, go fixed. If you can handle EMI increases of up to 20%, floating rate saves money over the long run. Most home loans in India are floating rate, and historically rates have cycled up and down."
+  },
+  {
+    "id": 4,
+    "category": "home_loan",
+    "title": "Home Loan Prepayment Strategy",
+    "scenario": "Borrower has a 50 lakh home loan at 8.5% for 20 years, 5 years into repayment. Received 5 lakh bonus.",
+    "context": "Outstanding principal is about 44 lakhs. Wondering whether to prepay or invest.",
+    "rules": [
+      "Prepaying a home loan saves more interest the earlier you do it",
+      "Partial prepayment in first 5-7 years gives maximum interest savings",
+      "Compare post-tax return on investment vs loan interest rate"
+    ],
+    "outcome": "Good decision to prepay. At 8.5%, guaranteed savings exceed most safe investment returns.",
+    "advice": "Prepay the 5 lakhs against your home loan. This single payment can reduce your tenure by 2-3 years and save you over 7-8 lakhs in interest. Prioritize prepayment over low-yield investments."
+  },
+  {
+    "id": 5,
+    "category": "home_loan",
+    "title": "Home Loan Near Retirement",
+    "scenario": "A 52-year-old wants a 30 lakh home loan at 8.75% for 15 years.",
+    "context": "Salary of 90,000/month, will retire at 60. Loan extends 7 years past retirement.",
+    "rules": [
+      "Loan tenure should ideally end before retirement",
+      "Post-retirement income is typically 30-50% of working income",
+      "Banks may limit tenure for older borrowers"
+    ],
+    "outcome": "Risky. Loan extends 7 years past retirement age with uncertain post-retirement income.",
+    "advice": "Reduce tenure to 8 years so the loan finishes before retirement. EMI will be higher at about 41,000/month (46% of income), so this needs careful budgeting. Alternatively, consider a smaller property or larger down payment."
+  },
+  {
+    "id": 6,
+    "category": "home_loan",
+    "title": "Home Loan for Rental Property",
+    "scenario": "Investor with 80K salary wants 35 lakh loan for rental property expected to yield 15,000/month rent.",
+    "context": "Second property purchase for income generation, existing home loan EMI of 20,000.",
+    "rules": [
+      "Rental yield in India averages 2-3% of property value",
+      "Rental income cannot fully offset EMI for most properties",
+      "Second home loan rates are typically 0.5% higher"
+    ],
+    "outcome": "Risky. Total EMI load with existing loan would be about 52,000 on 80,000 income.",
+    "advice": "The rental income of 15,000 does not cover the new EMI. Your total EMI burden would be 65% of income, which is dangerous. Wait until your income grows or existing loan reduces substantially before buying a second property."
+  },
+  {
+    "id": 7,
+    "category": "home_loan",
+    "title": "Low Down Payment Home Purchase",
+    "scenario": "Buyer making only 10% down payment on a 50 lakh property, borrowing 45 lakhs at 8.7%.",
+    "context": "Recently started career, limited savings, wants to buy home early.",
+    "rules": [
+      "Less than 20% down payment means higher loan amount and possibly higher rate",
+      "Banks may charge 0.1-0.25% premium for high LTV loans",
+      "Low equity means you are at risk if property prices drop"
+    ],
+    "outcome": "Moderate. Higher loan amount increases EMI and total interest. Consider saving more before buying.",
+    "advice": "Try to save for at least 20% down payment. This reduces your loan to 40 lakhs, lowering EMI significantly. The extra few months of saving can save you several lakhs over the loan tenure."
+  },
+  {
+    "id": 8,
+    "category": "home_loan",
+    "title": "Home Loan Refinancing Opportunity",
+    "scenario": "Existing home loan of 35 lakhs at 10% (taken 3 years ago). Current rates are 8.5%.",
+    "context": "Good credit score of 780, 17 years remaining on the loan.",
+    "rules": [
+      "Refinancing makes sense when rate difference is more than 0.5%",
+      "Consider processing fees and other charges when calculating savings",
+      "Transfer is easier within first 5-7 years of the loan"
+    ],
+    "outcome": "Good. Refinancing at 1.5% lower rate can save significant interest over remaining tenure.",
+    "advice": "At 1.5% lower rate, you could save roughly 6-8 lakhs in total interest. Factor in processing fees (usually 0.5-1% of outstanding), legal charges, and any prepayment penalties. Net savings should still be substantial."
+  },
+  {
+    "id": 9,
+    "category": "home_loan",
+    "title": "Joint Home Loan Benefits",
+    "scenario": "Married couple, both earning 70K each, considering joint home loan of 60 lakhs at 8.5%.",
+    "context": "Combined income 1.4L/month, no existing loans, both have good credit scores.",
+    "rules": [
+      "Joint loans allow higher eligibility based on combined income",
+      "Both co-borrowers can claim tax benefits on interest and principal",
+      "Women co-borrowers may get 0.05% rate concession from some banks"
+    ],
+    "outcome": "Good. EMI of about 52,000 is 37% of combined income. Tax benefits make effective cost lower.",
+    "advice": "This is well-structured. Both of you can claim up to 2L each in interest deduction under Section 24 and 1.5L each under Section 80C. If the wife is a co-borrower, some banks offer 0.05% rate concession. Effective EMI after tax savings could be significantly lower."
+  },
+  {
+    "id": 10,
+    "category": "home_loan",
+    "title": "Very Long Tenure Home Loan",
+    "scenario": "25 lakh home loan at 8.5% with 30-year tenure vs 15-year tenure comparison.",
+    "context": "Young borrower wanting lowest possible EMI.",
+    "rules": [
+      "30-year tenure nearly doubles total interest compared to 15 years",
+      "Monthly EMI difference between 15 and 30 year tenure can be 30-40%",
+      "Longer tenure means slower equity buildup in the property"
+    ],
+    "outcome": "Moderate for 30 years. The EMI is lower but you pay almost as much in interest as the loan itself.",
+    "advice": "At 30 years: EMI around 19,200, total interest about 44 lakhs. At 15 years: EMI around 24,600, total interest about 19 lakhs. You save 25 lakhs by choosing 15 years, with only 5,400 more per month. If you can manage the higher EMI, shorter tenure is much better financially."
+  },
+  {
+    "id": 11,
+    "category": "personal_loan",
+    "title": "Personal Loan for Wedding Expenses",
+    "scenario": "Taking 8 lakh personal loan at 14% for 5 years to fund a wedding.",
+    "context": "Earning 55K/month, no other loans, family pressure for a big wedding.",
+    "rules": [
+      "Personal loan rates are 10-18%, much higher than secured loans",
+      "Wedding expenses are a depreciating cost with no asset backing",
+      "Personal loan EMI should not exceed 15-20% of income"
+    ],
+    "outcome": "Risky. EMI of about 18,600/month is 34% of income for a non-investment expense.",
+    "advice": "We understand the family pressure, but borrowing 8 lakhs at 14% for a wedding means paying nearly 3.2 lakhs in interest alone. Consider a smaller celebration within budget, or borrow a lower amount. The total cost of this loan is 11.2 lakhs for a single event."
+  },
+  {
+    "id": 12,
+    "category": "personal_loan",
+    "title": "Personal Loan for Medical Emergency",
+    "scenario": "Urgent 3 lakh personal loan at 12% for 3 years for a medical procedure.",
+    "context": "Health insurance did not cover the full amount, need immediate funds.",
+    "rules": [
+      "Medical emergencies may justify higher-cost borrowing",
+      "Shorter tenure reduces total interest on personal loans",
+      "Check if hospital offers EMI options directly at lower rates"
+    ],
+    "outcome": "Moderate. EMI of about 9,960/month for 3 years. Necessary expense but explore all options.",
+    "advice": "Medical needs come first. But before taking a personal loan, check: Does your employer offer medical advances? Does the hospital have 0% EMI tie-ups? Can you use a credit card with 0% EMI conversion? These alternatives could save you the 58,000 you would pay in interest."
+  },
+  {
+    "id": 13,
+    "category": "personal_loan",
+    "title": "Personal Loan for Debt Consolidation",
+    "scenario": "Consolidating 5 lakh credit card debt at 36% APR into a 12% personal loan for 3 years.",
+    "context": "Multiple credit cards maxed out, minimum payments are not reducing balance.",
+    "rules": [
+      "Debt consolidation saves money when the new rate is significantly lower",
+      "Credit card revolving interest at 36-42% is the most expensive consumer debt",
+      "Consolidation only works if you stop adding new credit card debt"
+    ],
+    "outcome": "Good. Moving from 36% to 12% saves massive interest. But discipline is required.",
+    "advice": "This is one of the few cases where a personal loan is clearly the right move. At 36%, your credit card interest alone is 15,000/month on 5 lakhs. The personal loan EMI of about 16,600 actively reduces your principal. But you must freeze your credit cards and not accumulate new debt, otherwise you will be worse off than before."
+  },
+  {
+    "id": 14,
+    "category": "personal_loan",
+    "title": "Personal Loan for Vacation",
+    "scenario": "Taking 2.5 lakh personal loan at 15% for 2 years for an international vacation.",
+    "context": "Earning 65K/month, wants to take a family trip abroad.",
+    "rules": [
+      "Borrowing for discretionary spending like vacations is generally not recommended",
+      "Save and travel rather than travel and pay interest",
+      "2-year tenure minimizes interest damage on lifestyle loans"
+    ],
+    "outcome": "Avoid. Borrowing for leisure adds 40,000+ in interest to an already expensive trip.",
+    "advice": "Please reconsider. A 2.5 lakh loan at 15% means you pay about 2.92 lakhs total, with 42,000 wasted on interest. Instead, set up a monthly SIP of 10,500 and you will have the same amount in 2 years without any debt. The vacation will feel better knowing you do not owe money on it."
+  },
+  {
+    "id": 15,
+    "category": "personal_loan",
+    "title": "Small Personal Loan for Home Renovation",
+    "scenario": "1.5 lakh personal loan at 11% for 2 years for kitchen renovation.",
+    "context": "Stable income, minor renovation that improves home value.",
+    "rules": [
+      "Small personal loans under 2 lakhs have manageable interest costs",
+      "Home improvements can add value to property",
+      "Short tenure keeps total interest cost under control"
+    ],
+    "outcome": "Good. EMI of about 7,000 is manageable, and the renovation adds home value.",
+    "advice": "This is a reasonable use of a personal loan. The total interest is about 18,000, and kitchen renovations do add to home resale value. Make sure you have compared rates across 3-4 banks and chosen the lowest available."
+  },
+  {
+    "id": 16,
+    "category": "personal_loan",
+    "title": "High Interest Personal Loan",
+    "scenario": "5 lakh personal loan at 18% for 5 years from an NBFC.",
+    "context": "Borrower has low credit score (650), banks rejected application.",
+    "rules": [
+      "Rates above 15% for personal loans significantly increase total cost",
+      "Low credit scores lead to higher interest rates",
+      "Improving credit score by 50 points can reduce rate by 2-3%"
+    ],
+    "outcome": "Risky. Total interest at 18% over 5 years is about 2.8 lakhs on a 5 lakh loan.",
+    "advice": "At 18%, you will pay 7.8 lakhs total for a 5 lakh loan. That is extremely expensive. Consider: waiting 6-12 months to improve your credit score (pay all bills on time, reduce credit card usage below 30%), then reapply at banks for 11-13% rates. The wait could save you over 1 lakh in interest."
+  },
+  {
+    "id": 17,
+    "category": "personal_loan",
+    "title": "Personal Loan with Multiple Existing EMIs",
+    "scenario": "Taking 4 lakh personal loan. Already paying car EMI 12K and personal loan EMI 8K. Income 60K.",
+    "context": "Three active loans would mean significant portion of income goes to EMIs.",
+    "rules": [
+      "Total EMI-to-income ratio above 50% is red flag for lenders and borrowers",
+      "Multiple loans increase default risk during income disruption",
+      "Lenders check total obligation-to-income ratio before approval"
+    ],
+    "outcome": "Avoid. Total EMIs would reach 29,000+ on 60K income, which is nearly 50%.",
+    "advice": "Adding another loan when you already have 20,000 in monthly EMIs on 60,000 income is inviting trouble. One missed paycheck or unexpected expense could start a debt spiral. Focus on clearing the existing personal loan first (8K EMI), then reassess."
+  },
+  {
+    "id": 18,
+    "category": "personal_loan",
+    "title": "Personal Loan for Business Startup",
+    "scenario": "Taking 10 lakh personal loan at 13% for 5 years to fund a small business.",
+    "context": "Leaving salaried job to start own business, no other income source during initial months.",
+    "rules": [
+      "Using personal loans for business adds personal liability risk",
+      "Business income is unpredictable in first 1-2 years",
+      "Business loans or startup loans may have better terms and tax benefits"
+    ],
+    "outcome": "Risky. EMI of about 22,750 with uncertain business income is dangerous.",
+    "advice": "Starting a business with a personal loan is risky because the EMI starts immediately but business revenue may take 6-12 months. Look into Mudra loans (up to 10 lakhs at 8-12% with flexible repayment), startup-specific credit lines, or keep your job and start the business part-time initially."
+  },
+  {
+    "id": 19,
+    "category": "car_loan",
+    "title": "Affordable New Car Loan",
+    "scenario": "4 lakh car loan at 8.5% for 5 years for a compact car. Income 45K/month.",
+    "context": "First car purchase, needed for daily commute, no other loans.",
+    "rules": [
+      "Car loan EMI should not exceed 15% of monthly income",
+      "Cars depreciate 15-20% in first year, unlike homes",
+      "5-year tenure is standard for car loans"
+    ],
+    "outcome": "Good. EMI of about 8,200 is 18% of income. Slightly above ideal but manageable for a necessity.",
+    "advice": "The EMI is manageable and a commute car is a genuine need, not a luxury. Consider 20% down payment to reduce the loan to 3.2 lakhs, which would bring EMI to about 6,500 (14.5% of income). Also factor in insurance, fuel, and maintenance costs of about 5-7K/month."
+  },
+  {
+    "id": 20,
+    "category": "car_loan",
+    "title": "Luxury Car Loan Assessment",
+    "scenario": "12 lakh car loan at 9.5% for 7 years for a premium sedan. Income 85K/month.",
+    "context": "Wants to upgrade to a premium car, has existing home loan EMI of 25K.",
+    "rules": [
+      "7-year car tenure means you pay interest on a rapidly depreciating asset",
+      "Luxury cars lose 40-50% value in first 3 years",
+      "Total vehicle cost (EMI + insurance + fuel + maintenance) often overlooked"
+    ],
+    "outcome": "Risky. EMI of about 20,500 plus existing 25K means 45,500 in EMIs on 85K income (54%).",
+    "advice": "This would stretch your finances thin. The car will lose half its value in 3 years while you still owe money on it. Consider: a 3-year-old certified pre-owned version of the same car (40% cheaper), or wait until your home loan is further paid down. Total vehicle running costs will add another 10-15K/month."
+  },
+  {
+    "id": 21,
+    "category": "car_loan",
+    "title": "Used Car Loan Evaluation",
+    "scenario": "2.5 lakh loan at 11% for 3 years for a 4-year-old used car.",
+    "context": "Budget-conscious buyer, needs reliable transportation.",
+    "rules": [
+      "Used car loan rates are 1-3% higher than new car rates",
+      "Used cars have lower depreciation but higher maintenance risk",
+      "Short tenure is better for used car loans"
+    ],
+    "outcome": "Good. EMI of about 8,200 for 3 years is short and manageable.",
+    "advice": "Smart choice. A 4-year-old car in good condition with a3-year loan means you pay it off while the car still has good years left. Get a thorough inspection before buying, and keep a maintenance fund of 2-3K/month aside."
+  },
+  {
+    "id": 22,
+    "category": "car_loan",
+    "title": "Car Loan vs Paying Cash",
+    "scenario": "Has 6 lakhs in savings. Considering whether to pay cash for a 5.5 lakh car or take a loan.",
+    "context": "Savings earning 6% in FD, car loan rate would be 8.5%.",
+    "rules": [
+      "If loan rate exceeds investment return, paying cash saves money",
+      "Never wipe out your emergency fund to avoid a loan",
+      "Keep minimum 3-6 months expenses as emergency reserve"
+    ],
+    "outcome": "Moderate. Paying cash saves interest, but depleting savings is risky.",
+    "advice": "Do not drain all your savings. Here is a middle path: pay 3 lakhs as down payment (keeping 3 lakhs for emergencies), take a 2.5 lakh loan for 2 years. EMI would be about 11,350, and you keep your safety net intact. The interest cost of roughly 22,000 is worth the financial security."
+  },
+  {
+    "id": 23,
+    "category": "car_loan",
+    "title": "Long Tenure Car Loan Pitfall",
+    "scenario": "8 lakh car loan at 9% for 7 years to keep EMI low.",
+    "context": "Young professional wanting a mid-range car with lowest possible monthly payment.",
+    "rules": [
+      "Car loans beyond 5 years are generally not recommended",
+      "You could be upside-down (owe more than car is worth) in years 3-5",
+      "Total interest on 7-year car loan can be 30-40% of car price"
+    ],
+    "outcome": "Risky. Total interest of about 2.7 lakhs on an 8 lakh car that will be worth 2-3 lakhs in 7 years.",
+    "advice": "After 7 years, you will have paid 10.7 lakhs for a car worth maybe 2 lakhs. Choose a less expensive car that fits a 4-5 year loan, or save for a larger down payment. The sweet spot for car loans is 3-5 years."
+  },
+  {
+    "id": 24,
+    "category": "car_loan",
+    "title": "Two-Wheeler Loan",
+    "scenario": "1.2 lakh two-wheeler loan at 10% for 3 years.",
+    "context": "College graduate in first job, earning 25K, needs affordable transport.",
+    "rules": [
+      "Two-wheeler loans have higher rates but lower absolute amounts",
+      "EMI should be manageable alongside rent and other expenses",
+      "Short tenure of 2-3 years is best for two-wheeler loans"
+    ],
+    "outcome": "Good. EMI of about 3,870/month is 15.5% of income. Manageable for a necessity.",
+    "advice": "This is a sensible choice for basic transportation needs. The total interest of about 19,300 is modest. If possible, try to close it in 2 years (EMI around 5,540) to save about 6,000 in interest."
+  },
+  {
+    "id": 25,
+    "category": "education_loan",
+    "title": "Domestic Education Loan",
+    "scenario": "8 lakh education loan at 10% for 7 years for an MBA in India.",
+    "context": "Expected salary after MBA: 12-15 LPA. Current family income: 50K/month.",
+    "rules": [
+      "Education loans have moratorium period (course duration + 6-12 months)",
+      "Post-MBA salary should cover EMI comfortably within 2-3 years",
+      "Education loans up to 7.5 lakhs do not need collateral"
+    ],
+    "outcome": "Good. Post-MBA, EMI of about 13,300 would be 10-13% of expected salary.",
+    "advice": "This is a solid investment. An MBA from a reputable college can multiply your earning potential. The loan has tax benefits under Section 80E for interest paid (no upper limit). Start prepaying once you start earning to reduce tenure and save on interest."
+  },
+  {
+    "id": 26,
+    "category": "education_loan",
+    "title": "Study Abroad Education Loan",
+    "scenario": "25 lakh education loan at 11% for 10 years for MS in USA.",
+    "context": "Expected salary abroad: $70-80K/year. Family providing 5 lakhs from savings.",
+    "rules": [
+      "Study abroad loans are larger and need collateral above 7.5 lakhs",
+      "Currency risk: if you return to India, repaying in rupees on Indian salary is harder",
+      "Grace period of 6-12 months after course completion before EMI starts"
+    ],
+    "outcome": "Good if staying abroad, Moderate if returning to India. EMI of about 34,400 is manageable on foreign salary.",
+    "advice": "If you stay abroad and earn in dollars, this loan is very manageable. At $70K/year, the EMI is under 5% of income. If you plan to return to India, evaluate carefully. An Indian salary of even 15-20 LPA would make this EMI (34,400) about 20-27% of monthly income, which is still manageable but tighter."
+  },
+  {
+    "id": 27,
+    "category": "education_loan",
+    "title": "Education Loan with Scholarship Offset",
+    "scenario": "Total course cost 15 lakhs, scholarship covers 6 lakhs. Need 9 lakh education loan at 9.5%.",
+    "context": "Strong academic record, scholarship from university, parents contributing 3 lakhs.",
+    "rules": [
+      "Scholarships dramatically improve loan-to-outcome ratio",
+      "Smaller loan means faster repayment and less interest burden",
+      "Strong academics often correlate with better placement outcomes"
+    ],
+    "outcome": "Good. Reduced loan amount makes this very manageable post-graduation.",
+    "advice": "Excellent situation. With the scholarship reducing the loan to 9 lakhs, your post-study EMI will be modest. Apply for additional scholarships or teaching assistantships during the course to further reduce the burden. The tax benefit on education loan interest is also available."
+  },
+  {
+    "id": 28,
+    "category": "education_loan",
+    "title": "Education Loan vs Using Savings",
+    "scenario": "Parents have 12 lakhs in savings for child's 10 lakh education expenses.",
+    "context": "Parents are 50 years old, 10 years to retirement. Savings are their retirement fund partially.",
+    "rules": [
+      "Using retirement savings for education can jeopardize parents' future",
+      "Education loan interest is tax deductible, savings growth may not match",
+      "Student takes ownership of debt, building financial responsibility"
+    ],
+    "outcome": "Moderate. Better to take a partial loan and preserve parents' retirement savings.",
+    "advice": "Do not deplete retirement savings. Take a 6-7 lakh education loan and use only 3-4 lakhs from savings. The child can repay the education loan from post-graduation income, but parents cannot easily rebuild retirement savings in their 50s. The tax deduction on loan interest (Section 80E) is an added benefit."
+  },
+  {
+    "id": 29,
+    "category": "education_loan",
+    "title": "Education Loan for High-Cost Program",
+    "scenario": "40 lakh education loan at 11.5% for MBA at a premier international university.",
+    "context": "Expected post-MBA salary: 25-35 LPA or $120K+ abroad.",
+    "rules": [
+      "High-cost programs need strong ROI to justify the investment",
+      "Large education loans above 20 lakhs require collateral property",
+      "Top programs have placement support that justifies the premium"
+    ],
+    "outcome": "Moderate. High loan amount but justified if program has strong placement record.",
+    "advice": "The key question is placement outcome. If the university places 90%+ students at 25 LPA+, then this loan pays for itself within 3-4 years of working. Verify placement statistics independently. Also check if the university has tie-ups with Indian banks for better rates."
+  },
+  {
+    "id": 30,
+    "category": "education_loan",
+    "title": "Education Loan Moratorium Period",
+    "scenario": "Student will start repaying 7 lakh education loan only after course completion (2 year course + 6 month grace).",
+    "context": "Interest accrues during moratorium, increasing total repayment amount.",
+    "rules": [
+      "Simple interest accrues during moratorium on most education loans",
+      "Paying at least the interest during study period saves significant money",
+      "Total loan amount at repayment start is original principal plus accrued interest"
+    ],
+    "outcome": "Plan carefully. Without paying interest during moratorium, effective loan becomes 8.75+ lakhs.",
+    "advice": "If possible, pay the monthly interest of about 5,800 during your course through part-time work or family support. This prevents interest from being added to principal. If you cannot pay during studies, understand that your actual loan will be about 1.5-2 lakhs higher when repayment begins."
+  },
+  {
+    "id": 31,
+    "category": "emi_affordability",
+    "title": "Safe EMI Zone: Under 30% of Income",
+    "scenario": "Monthly income of 70,000 with proposed EMI of 18,000 (26% of income).",
+    "context": "Standard salaried individual with moderate living expenses in a tier-2 city.",
+    "rules": [
+      "EMI under 30% of gross income is considered the safe zone",
+      "Leaves 70% for living expenses, savings, and emergencies",
+      "This ratio allows comfortable living without financial stress"
+    ],
+    "outcome": "Good. Comfortable affordability with room for savings and lifestyle.",
+    "advice": "This EMI level lets you maintain your current lifestyle while also saving and investing. Aim to invest at least 20% of your remaining income for long-term wealth building."
+  },
+  {
+    "id": 32,
+    "category": "emi_affordability",
+    "title": "Stretched EMI Zone: 30-40% of Income",
+    "scenario": "Monthly income of 55,000 with proposed EMI of 19,000 (35% of income).",
+    "context": "Young professional in metro city with high rent and living costs.",
+    "rules": [
+      "30-40% EMI range is manageable but requires careful budgeting",
+      "No room for additional loans or unexpected expenses",
+      "One income disruption could cause payment difficulties"
+    ],
+    "outcome": "Moderate. Workable but leaves limited financial flexibility.",
+    "advice": "You can manage this EMI but it will be tight. Build a 3-month emergency fund before taking this loan. Cut discretionary spending and avoid any additional borrowing during the loan tenure."
+  },
+  {
+    "id": 33,
+    "category": "emi_affordability",
+    "title": "Danger Zone: 40-50% of Income",
+    "scenario": "Monthly income of 40,000 with proposed EMI of 18,000 (45% of income).",
+    "context": "Single income household with family of three in a metro city.",
+    "rules": [
+      "Above 40% EMI is considered high risk by most financial advisors",
+      "Any income reduction (job loss, pay cut) immediately threatens loan repayment",
+      "Quality of life suffers significantly at this EMI level"
+    ],
+    "outcome": "Risky. Nearly half the income goes to EMI, leaving very little for other needs.",
+    "advice": "This is a dangerous level. After EMI, you have only 22,000 for rent, food, transport, healthcare, and everything else for a family. One unexpected expense could push you into default. Reconsider the loan amount, or explore ways to increase income first."
+  },
+  {
+    "id": 34,
+    "category": "emi_affordability",
+    "title": "Critical Zone: Over 50% of Income",
+    "scenario": "Monthly income of 35,000, total EMI obligations of 20,000 (57% of income).",
+    "context": "Multiple loans running simultaneously, struggling with monthly expenses.",
+    "rules": [
+      "Above 50% EMI to income means probable financial distress",
+      "Debt consolidation or restructuring should be explored",
+      "Banks will generally refuse new loans at this ratio"
+    ],
+    "outcome": "Avoid any additional borrowing. Seek professional financial counseling.",
+    "advice": "You are in a debt trap zone. Do not take any new loans. Prioritize: 1) Pay minimum on all loans to avoid default, 2) Put any extra money toward the highest-interest loan first (avalanche method), 3) Look for ways to increase income through freelance work or overtime, 4) Consider negotiating with lenders for lower rates or extended tenure to reduce monthly burden."
+  },
+  {
+    "id": 35,
+    "category": "emi_affordability",
+    "title": "Multiple Loan EMI Management",
+    "scenario": "Home EMI 25K + Car EMI 10K + Personal EMI 8K = 43K total on 1 lakh income.",
+    "context": "43% of income going to EMIs across three different loans.",
+    "rules": [
+      "Total EMI across all loans should not exceed 40% of income",
+      "Multiple loans increase the probability of missing one payment",
+      "Prioritize paying off highest-rate loan first"
+    ],
+    "outcome": "Risky. Total EMI burden is at the upper limit. No room for additional borrowing.",
+    "advice": "You are right at the danger threshold. Focus on clearing the personal loan first (highest rate). Once that 8K EMI is gone, your ratio drops to 35%, which is more comfortable. Absolutely avoid any new loans until at least one existing loan is fully repaid."
+  },
+  {
+    "id": 36,
+    "category": "emi_affordability",
+    "title": "Variable Income EMI Planning",
+    "scenario": "Freelancer earning 50K-1.2L/month (average 75K) considering 20K EMI.",
+    "context": "Income varies significantly month to month, no guaranteed salary.",
+    "rules": [
+      "Variable income earners should calculate EMI against worst-case monthly income",
+      "Keep 6 months EMI as a buffer fund specifically for lean months",
+      "EMI should be affordable even in lowest-income months"
+    ],
+    "outcome": "Moderate. The EMI needs to be manageable even in a 50K month.",
+    "advice": "Calculate affordability based on your worst month (50K), not the average. At 50K, the 20K EMI is 40%, which is already risky. Either reduce the loan to keep EMI at 12-15K, or build a buffer of 6x EMI (1.2 lakhs) before taking the loan. This buffer protects you during lean months."
+  },
+  {
+    "id": 37,
+    "category": "emi_affordability",
+    "title": "EMI with Dependents",
+    "scenario": "Income 80K, EMI 25K (31%), but supporting parents and a child's school fees totaling 20K/month.",
+    "context": "Effective disposable income is 60K after dependent expenses, making real EMI ratio 42%.",
+    "rules": [
+      "True affordability must account for non-negotiable family expenses",
+      "School fees, medical support for parents are not optional expenses",
+      "Calculate EMI ratio on income minus essential family obligations"
+    ],
+    "outcome": "Risky when family obligations are factored in. Real disposable income makes this tight.",
+    "advice": "While 25K on 80K looks like 31%, your actual available income after family obligations is 60K. So the real EMI burden is 42%, which is risky. Factor in all fixed commitments when evaluating affordability. Consider reducing the loan amount or tenure."
+  },
+  {
+    "id": 38,
+    "category": "emi_affordability",
+    "title": "Emergency Fund Before EMI",
+    "scenario": "Has enough income for a 20K EMI but only 30K in savings.",
+    "context": "No emergency cushion. Any disruption would immediately affect loan payments.",
+    "rules": [
+      "Build 3-6 months emergency fund before taking on new EMIs",
+      "Emergency fund should be in liquid, accessible instruments",
+      "Without emergency buffer, one unexpected expense can trigger loan default"
+    ],
+    "outcome": "Wait. Build emergency fund first before committing to new EMI.",
+    "advice": "Save at least 1.5 to 2 lakhs as emergency fund before starting any new loan. At current savings of 30K, you are one car repair or hospital visit away from missing an EMI. Put the loan decision on hold for 4-6 months while you build this buffer."
+  },
+  {
+    "id": 39,
+    "category": "savings_investment",
+    "title": "The 50-30-20 Budget Rule",
+    "scenario": "How to split a 60K monthly salary between needs, wants, and savings.",
+    "context": "Young professional looking for a simple budgeting framework.",
+    "rules": [
+      "50% for needs: rent, groceries, transport, insurance, minimum EMIs",
+      "30% for wants: dining out, entertainment, shopping, hobbies",
+      "20% for savings: investments, emergency fund, debt prepayment"
+    ],
+    "outcome": "Allocate 30K for essentials, 18K for lifestyle, 12K for savings and investments.",
+    "advice": "This is a great starting framework. If you can push savings to 30% (18K), you will build wealth much faster. Start with a liquid emergency fund, then move to SIP in mutual funds. The key is automating your savings through SIPs on salary day."
+  },
+  {
+    "id": 40,
+    "category": "savings_investment",
+    "title": "Emergency Fund Basics",
+    "scenario": "How large should an emergency fund be?",
+    "context": "Common question for anyone starting their financial planning journey.",
+    "rules": [
+      "Single income: 6 months of expenses as emergency fund",
+      "Dual income household: 3-4 months of expenses",
+      "Self-employed or freelancer: 9-12 months of expenses",
+      "Keep in savings account or liquid mutual fund for instant access"
+    ],
+    "outcome": "Build based on your income stability. Start small, grow steadily.",
+    "advice": "If your monthly expenses are 40K, aim for 2.4 lakhs as emergency fund. Do not start investing in stocks or taking loans until this is in place. A liquid fund or high-interest savings account works best. This is not an investment, it is insurance against life surprises."
+  },
+  {
+    "id": 41,
+    "category": "savings_investment",
+    "title": "SIP vs Lumpsum Investment",
+    "scenario": "Have 2 lakhs to invest. Should it be lumpsum in mutual fund or monthly SIP?",
+    "context": "Market is at all-time highs, investor is nervous about timing.",
+    "rules": [
+      "SIP averages out purchase price, reducing timing risk",
+      "Lumpsum works better in clearly undervalued markets",
+      "SIP is psychologically easier and builds discipline",
+      "Studies show lumpsum outperforms SIP about 65% of the time over long periods"
+    ],
+    "outcome": "For risk-averse investors, SIP is safer. For those with long horizon, lumpsum often wins.",
+    "advice": "If the market feels expensive and you are worried, split it: invest 50K now and start a SIP of 15K/month for 10 months. This gives you partial market exposure immediately while averaging the rest. For amounts under 5 lakhs, the difference between SIP and lumpsum is modest."
+  },
+  {
+    "id": 42,
+    "category": "savings_investment",
+    "title": "Saving for Young Professionals",
+    "scenario": "Just started earning 35K. How much to save and where?",
+    "context": "First job, staying with parents, minimal responsibilities.",
+    "rules": [
+      "Save at least 30-40% when you have low expenses and no dependents",
+      "This is the best time to build savings habits",
+      "Start SIP in an index fund with as little as 500/month"
+    ],
+    "outcome": "Save aggressively now while expenses are low.",
+    "advice": "Golden opportunity. With minimal expenses, try to save 12-15K per month: 5K in emergency fund (until you reach 1 lakh), 5K in equity SIP (index fund like Nifty 50), 2-5K in PPF or NPS for tax savings. When responsibilities grow later, you will thank yourself for starting now."
+  },
+  {
+    "id": 43,
+    "category": "savings_investment",
+    "title": "Savings for Families",
+    "scenario": "Family of four, income 90K, want to save for children's education.",
+    "context": "Children ages 5 and 8, need education fund in 10-13 years.",
+    "rules": [
+      "Education inflation in India runs 10-12% annually",
+      "Start early to benefit from compounding over a decade",
+      "Use equity-oriented funds for 10+ year goals, shift to debt closer to goal"
+    ],
+    "outcome": "Start a dedicated SIP now. Even moderate amounts grow significantly over 10 years.",
+    "advice": "A SIP of 8K/month in an equity fund, growing at average 12%, can become about 18-20 lakhs in 13 years. Start two separate SIPs for each child. Review and increase the SIP amount by 10% every year with salary hikes. This is the single most impactful financial decision for your children's future."
+  },
+  {
+    "id": 44,
+    "category": "savings_investment",
+    "title": "Risk vs Return Trade-off",
+    "scenario": "Comparing FD at 7% vs equity mutual fund averaging 12-14% over 10 years.",
+    "context": "Investor has 10-year horizon but is risk-averse.",
+    "rules": [
+      "FDs give guaranteed returns but barely beat inflation after tax",
+      "Equity funds have higher returns with short-term volatility",
+      "Over 10+ years, equity has outperformed FDs in India consistently",
+      "Post-tax FD returns (in 30% bracket) are only about 4.9%"
+    ],
+    "outcome": "For 10-year goals, equity wins. For 1-2 year goals, FDs are safer.",
+    "advice": "At 10 years, you can ride out market ups and downs. A mix works best: 70% in equity mutual funds, 30% in debt funds or FDs. The equity portion handles growth, and debt provides stability. As you get closer to your goal (within 2-3 years), shift more to debt."
+  },
+  {
+    "id": 45,
+    "category": "credit_card",
+    "title": "Minimum Payment Trap",
+    "scenario": "Credit card balance of 1.5 lakhs, paying only minimum due of 3,750/month.",
+    "context": "At 36% APR, minimum payments barely cover interest.",
+    "rules": [
+      "Credit card interest at 36-42% is the most expensive consumer debt",
+      "Minimum payment keeps you in debt for decades",
+      "On 1.5L at 36%, monthly interest alone is about 4,500"
+    ],
+    "outcome": "Urgent action needed. Minimum payments will take 10+ years to clear this debt.",
+    "advice": "Your minimum payment of 3,750 does not even cover the monthly interest of 4,500. Your debt is actually growing each month. Take immediate steps: 1) Stop using the card completely, 2) Pay as much above minimum as possible, 3) Consider a personal loan at 12-15% to consolidate and close this credit card debt, 4) Even at 15%, a personal loan will save you thousands compared to 36% credit card interest."
+  },
+  {
+    "id": 46,
+    "category": "credit_card",
+    "title": "Balance Transfer Strategy",
+    "scenario": "Have 2 lakh credit card debt at 36%. Bank offering balance transfer at 12% for 12 months.",
+    "context": "Promotional balance transfer offer with 2% transfer fee.",
+    "rules": [
+      "Balance transfers can save thousands if you pay off within promotional period",
+      "After promotional period, rate reverts to regular (often higher) rate",
+      "Transfer fee of 2-3% is still much less than ongoing 36% interest"
+    ],
+    "outcome": "Good strategy if you can pay off within the promotional period.",
+    "advice": "Transfer immediately. At 12%, your monthly interest drops from 6,000 to 2,000. Pay 18,666/month to clear the 2 lakhs within 12 months. The 4,000 transfer fee is nothing compared to the 48,000 interest you would pay at the old rate. Mark the calendar for when the promo period ends."
+  },
+  {
+    "id": 47,
+    "category": "credit_card",
+    "title": "Credit Card Interest True Cost",
+    "scenario": "Purchased a phone worth 30,000 on credit card, converting to 6-month EMI at 15%.",
+    "context": "0% EMI offered by merchant but bank charges 15% processing fee spread as interest.",
+    "rules": [
+      "So-called 0% EMI often has hidden processing fees of 12-18%",
+      "True cost of credit card EMI is the item price plus total fees",
+      "Compare against simple bank personal loan or pay cash if possible"
+    ],
+    "outcome": "Moderate. Check the actual fee structure. True cost may be higher than advertised.",
+    "advice": "Calculate the total: 6 EMIs of 5,000 = 30,000 but check for processing fee (usually 1-2% per month). The actual payment might be 31,500-32,000. For a 30K purchase, this 1,500-2,000 extra is not terrible, but paying cash or from savings always wins. Reserve credit card EMI for genuine needs, not impulse purchases."
+  },
+  {
+    "id": 48,
+    "category": "debt_management",
+    "title": "Debt Snowball Method",
+    "scenario": "Multiple debts: Credit card 50K at 36%, personal loan 2L at 14%, car loan 3L at 9%.",
+    "context": "Wants to become debt-free. Has 15K extra per month beyond minimum payments.",
+    "rules": [
+      "Snowball method: pay minimum on all debts, put extra money toward the smallest balance first",
+      "Gives quick wins and psychological motivation",
+      "Not mathematically optimal but psychologically effective"
+    ],
+    "outcome": "Clear the 50K credit card first, then attack the personal loan, then the car loan.",
+    "advice": "Snowball order: 1) Smash the 50K credit card debt first (3-4 months with your extra 15K), 2) Then redirect all money to the personal loan, 3) Finally the car loan. Each debt you eliminate frees up its minimum payment for the next one. Total time to debt-free: roughly 30-36 months."
+  },
+  {
+    "id": 49,
+    "category": "debt_management",
+    "title": "Debt Avalanche Method",
+    "scenario": "Same debts as snowball: Credit card 50K at 36%, personal loan 2L at 14%, car loan 3L at 9%.",
+    "context": "Mathematically optimal approach to minimize total interest paid.",
+    "rules": [
+      "Avalanche method: pay minimum on all, put extra toward highest interest rate first",
+      "Saves the most money in total interest",
+      "Requires more discipline as the highest rate loan might also be the largest"
+    ],
+    "outcome": "Attack the credit card first (highest rate), then personal loan, then car loan.",
+    "advice": "In this case, both snowball and avalanche agree: start with the credit card at 36%. The avalanche method saves you about 8,000-12,000 in total interest compared to snowball for these specific balances. Since the credit card is both the smallest and highest-rate, you get psychological wins AND mathematical efficiency."
+  },
+  {
+    "id": 50,
+    "category": "interest_rates",
+    "title": "Fixed vs Floating Interest Rate",
+    "scenario": "Home loan offered at 8.5% floating or 9.75% fixed.",
+    "context": "1.25% difference is significant over a long tenure loan.",
+    "rules": [
+      "Floating rate tracks RBI repo rate changes",
+      "Fixed rate provides payment certainty but costs more upfront",
+      "Most home loans in India reset rates every 3-6 months for floating"
+    ],
+    "outcome": "Floating is better if you expect rates to stay stable or drop. Fixed if you prefer certainty.",
+    "advice": "For a 20-year home loan, that 1.25% difference translates to roughly 10-12 lakhs more in total interest for fixed rate. Historically, floating rates have been favorable over long periods because rates cycle up and down. Go floating unless you genuinely cannot handle a 15-20% increase in EMI during rate hikes."
+  },
+  {
+    "id": 51,
+    "category": "loan_tenure",
+    "title": "Short vs Long Tenure Trade-off",
+    "scenario": "10 lakh loan at 10%. Comparing 3-year vs 7-year tenure.",
+    "context": "3-year EMI: 32,267. 7-year EMI: 16,601. Interest: 1.61L vs 3.94L.",
+    "rules": [
+      "Shorter tenure = higher EMI but less total interest",
+      "Longer tenure = lower EMI but significantly higher total cost",
+      "The sweet spot depends on your income and other expenses"
+    ],
+    "outcome": "Choose shortest tenure that keeps EMI under 35% of income.",
+    "advice": "Look at the numbers: 3 years saves you 2.33 lakhs in interest. If you can afford the 32K EMI, take the 3-year option. If not, try 5 years (EMI 21,247, interest 2.75L) as a middle ground. Every year you add to tenure costs you more than you might think."
+  },
+  {
+    "id": 52,
+    "category": "prepayment",
+    "title": "Partial Prepayment Benefits",
+    "scenario": "Home loan of 30L at 8.5% for 20 years. Want to prepay 2L after 3 years.",
+    "context": "Received annual bonus, considering using it for loan prepayment.",
+    "rules": [
+      "RBI mandates no prepayment penalty on floating rate home loans",
+      "Earlier prepayments save more interest than later ones",
+      "Each prepayment reduces both outstanding principal and total interest"
+    ],
+    "outcome": "Highly recommended. A 2L prepayment in year 3 can save 4-5L in total interest.",
+    "advice": "Prepay it. In year 3, your outstanding is about 28.5L. Reducing it by 2L saves roughly 4.5 lakhs in interest and reduces tenure by about 2 years. Make it a habit: prepay 1-2L every year from bonuses. Over 20 years, this strategy can save you 15-20 lakhs in interest and finish the loan 5-7 years early."
+  },
+  {
+    "id": 53,
+    "category": "prepayment",
+    "title": "Full Foreclosure Decision",
+    "scenario": "Personal loan outstanding 3L at 14%, 2 years remaining. Have 3.5L in savings.",
+    "context": "Can close the loan entirely but it would use most of the savings.",
+    "rules": [
+      "Personal loan foreclosure may carry 2-4% penalty on outstanding",
+      "Paying off 14% debt is equivalent to a guaranteed 14% return on your money",
+      "Never use entire savings for foreclosure, keep emergency buffer"
+    ],
+    "outcome": "Partially close. Pay 2L to reduce burden, keep 1.5L as emergency fund.",
+    "advice": "Do not close fully. Pay 2 lakhs toward the loan (check foreclosure charges first, expect about 4-6K in fees). This cuts your remaining EMI tenure significantly and saves about 30-35K in interest. Keep 1.5 lakhs as your safety net. Getting rid of the 14% debt with guaranteed savings is one of the best returns you would find."
+  },
+  {
+    "id": 54,
+    "category": "financial_rules",
+    "title": "Rule of 72",
+    "scenario": "How long will it take for an investment to double at different returns?",
+    "context": "Simple rule for estimating growth of investments or cost of debt.",
+    "rules": [
+      "Divide 72 by the annual return rate to get approximate doubling time",
+      "At 8%: money doubles in 9 years",
+      "At 12%: money doubles in 6 years",
+      "At 15%: money doubles in 4.8 years",
+      "Works inversely for debt too: at 18% credit card rate, your debt doubles in 4 years"
+    ],
+    "outcome": "Quick mental model for understanding compound growth or compound debt.",
+    "advice": "Use this rule as a quick sanity check. If someone offers you a scheme promising to double money in 2 years, that implies 36% returns per year, which is unrealistic for legitimate investments. Similarly, realize that your 18% credit card debt is literally doubling every 4 years if unpaid."
+  },
+  {
+    "id": 55,
+    "category": "financial_rules",
+    "title": "Debt-to-Income Ratio Golden Rules",
+    "scenario": "What percentage of income should go to various debt categories?",
+    "context": "Framework for evaluating whether your debt levels are healthy.",
+    "rules": [
+      "Home loan EMI: 25-30% of gross income maximum",
+      "Total EMIs (all loans combined): 35-40% of gross income maximum",
+      "Individual non-housing loan: 10-15% of income each",
+      "Credit card spending: limit to amounts you can repay fully each month"
+    ],
+    "outcome": "Following these ratios keeps your finances healthy and stress-free.",
+    "advice": "These are not just guidelines, they protect your financial health. Banks use similar ratios to evaluate loan applications. If you are already above these limits, focus on reducing debt before taking on more. Track your total EMI-to-income ratio monthly."
+  },
+  {
+    "id": 56,
+    "category": "financial_rules",
+    "title": "The 28/36 Rule for Housing",
+    "scenario": "How much of income should go to housing costs?",
+    "context": "Combined housing cost rule including EMI, insurance, and maintenance.",
+    "rules": [
+      "28% rule: housing costs (EMI + insurance + maintenance + property tax) should be under 28% of gross income",
+      "36% rule: total debt payments should be under 36% of gross income",
+      "Many Indian financial planners adapt this to 30/40 for Indian conditions"
+    ],
+    "outcome": "Keep housing under 28-30% and total debt under 36-40% of income.",
+    "advice": "When evaluating a home loan, add 3,000-5,000/month for maintenance and property tax on top of the EMI. If the total crosses 30% of income, you may be stretching too much. This is especially important in metro cities where property taxes and maintenance are steep."
+  },
+  {
+    "id": 57,
+    "category": "financial_rules",
+    "title": "Age-Based Asset Allocation",
+    "scenario": "How should investment allocation change with age?",
+    "context": "Classic rule of thumb for equity vs debt allocation.",
+    "rules": [
+      "Traditional rule: equity allocation = 100 minus your age",
+      "At 25: 75% equity, 25% debt/fixed income",
+      "At 40: 60% equity, 40% debt",
+      "At 55: 45% equity, 55% debt",
+      "Modern variant uses 110 or 120 minus age for more aggressive growth"
+    ],
+    "outcome": "Younger investors should have more equity exposure, gradually shifting to debt.",
+    "advice": "This is a starting point, not a strict rule. Your actual allocation should consider your risk tolerance, financial goals, and income stability. A 30-year-old government employee can afford more equity risk than a 30-year-old freelancer with variable income."
+  },
+  {
+    "id": 58,
+    "category": "loan_comparison",
+    "title": "Home Loan Rate Comparison Across Banks",
+    "scenario": "Comparing home loan offers from SBI (8.4%), HDFC (8.6%), ICICI (8.5%), and an NBFC (9.2%).",
+    "context": "On a 30 lakh, 20-year loan, even 0.2% difference matters.",
+    "rules": [
+      "0.2% rate difference on 30L for 20 years amounts to about 1.5 lakh in interest",
+      "Check processing fees, legal charges, and hidden costs besides the rate",
+      "Public sector banks often have lowest rates but slower processing"
+    ],
+    "outcome": "Choose the lowest rate but factor in total cost including fees.",
+    "advice": "On a 30 lakh 20-year loan: SBI at 8.4% costs roughly 25.8L in interest, while the NBFC at 9.2% costs 30.4L. That is 4.6 lakhs more for the NBFC. Always go with the lowest rate from a reputable lender. Processing fees of 10-20K are minor compared to years of interest savings."
+  },
+  {
+    "id": 59,
+    "category": "financial_planning",
+    "title": "Loan or Investment Decision Framework",
+    "scenario": "Should extra money go toward loan prepayment or mutual fund investment?",
+    "context": "Common dilemma when you have both an active loan and investment goals.",
+    "rules": [
+      "Compare post-tax loan interest rate with expected post-tax investment return",
+      "Home loan at 8.5% with tax benefit has effective rate of about 6% in 30% bracket",
+      "If expected equity return is 12% (post-tax ~10%), investing may win over prepayment",
+      "But loan prepayment carries zero risk while investments carry market risk"
+    ],
+    "outcome": "For home loans with tax benefits, investing often wins. For personal/car loans, prepay first.",
+    "advice": "Simple framework: if loan rate after tax benefit is below 8%, you can invest the extra money. If effective rate is above 10%, prepay the loan for guaranteed returns. For the grey zone (8-10%), do both. Put half toward investments and half toward prepayment. This way you build wealth while reducing debt."
+  },
+  {
+    "id": 60,
+    "category": "financial_planning",
+    "title": "The Cost of Waiting to Invest",
+    "scenario": "Starting SIP at age 25 vs age 35 for retirement at 60.",
+    "context": "Illustrating the massive impact of a 10-year head start in investing.",
+    "rules": [
+      "Starting at 25 with 5K/month at 12% gives 3.25 crores by 60",
+      "Starting at 35 with 5K/month at 12% gives only 95 lakhs by 60",
+      "To match the 25-year-old's corpus, the 35-year-old needs 17K/month",
+      "Time is the most powerful factor in compounding"
+    ],
+    "outcome": "Starting 10 years earlier with the same amount gives more than 3x the final corpus.",
+    "advice": "If you are in your 20s, start investing now, even if it is just 1,000 or 2,000 per month. The habit matters more than the amount at this stage. Compounding needs time to work its magic, and every year of delay costs you significantly more than you might realize."
+  }
+]
